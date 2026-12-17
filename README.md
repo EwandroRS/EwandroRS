@@ -8,7 +8,7 @@
 
 ## Bem-vindo ao meu GitHub
 
-Sou estudante de **Sistemas de Informação (4º período)** com foco em **Desenvolvimento Web Full Stack**.  
+Desenvolvedor com foco em **Desenvolvimento Web Full Stack**.  
 Experiência prática com **React**, **Node.js**, **Express** e **Python**.
 
 ---
@@ -44,6 +44,14 @@ Experiência prática com **React**, **Node.js**, **Express** e **Python**.
 - Integração de APIs e microsserviços
 - Boas práticas em React e Node.js
 - Fundamentos de machine learning com Python
+
+---
+
+## Meu Setup
+
+<p align="center">
+  <img src="./rig-specs.svg" alt="My Rig Specs" width="100%" />
+</p>
 
 ---
 
