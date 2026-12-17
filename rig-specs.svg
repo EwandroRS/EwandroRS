@@ -1,1 +1,195 @@
 
+<svg width="820" height="390" viewBox="0 0 820 390" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <linearGradient id="bg" x1="0" y1="0" x2="820" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09090b" />
+      <stop offset="50%" stop-color="#0f0a0c" />
+      <stop offset="100%" stop-color="#08080a" />
+    </linearGradient>
+
+    
+    <linearGradient id="borderGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#27272a" />
+      <stop offset="40%" stop-color="#e11d48" />
+      <stop offset="50%" stop-color="#ff4d6d" />
+      <stop offset="60%" stop-color="#e11d48" />
+      <stop offset="100%" stop-color="#27272a" />
+      <animateTransform attributeName="gradientTransform" type="translate" from="-1 0" to="1 0" dur="4s" repeatCount="indefinite" />
+    </linearGradient>
+
+    
+    <linearGradient id="barGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9f1239" />
+      <stop offset="100%" stop-color="#ff2a55" />
+    </linearGradient>
+
+    
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1" />
+    </pattern>
+
+    
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="816" height="386" rx="14" />
+    </clipPath>
+
+    
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+
+    .fade-in { opacity: 0; animation: fadeUp 0.6s ease-out forwards; }
+    .d1 { animation-delay: 0.1s; }
+    .d2 { animation-delay: 0.25s; }
+    .d3 { animation-delay: 0.4s; }
+    .d4 { animation-delay: 0.55s; }
+    .d5 { animation-delay: 0.7s; }
+    .d6 { animation-delay: 0.85s; }
+    .d7 { animation-delay: 1.0s; }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .pulse {
+      animation: pulseDot 2s ease-in-out infinite;
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; r: 4; }
+      50% { opacity: 0.45; r: 3; }
+    }
+
+    .blink {
+      animation: blinkCursor 1s step-end infinite;
+    }
+    @keyframes blinkCursor {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    .scanline {
+      animation: scan 6s linear infinite;
+    }
+    @keyframes scan {
+      0% { transform: translateY(-40px); }
+      100% { transform: translateY(420px); }
+    }
+
+    .bar-fill {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: growBar 1.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes growBar {
+      from { transform: scaleX(0); }
+      to { transform: scaleX(1); }
+    }
+  </style>
+
+  
+  <rect x="2" y="2" width="816" height="386" rx="14" fill="url(#bg)" stroke="url(#borderGlow)" stroke-width="2" />
+
+  
+  <g clip-path="url(#cardClip)">
+    
+    <rect x="2" y="2" width="816" height="386" fill="url(#grid)" />
+
+    
+    <circle cx="760" cy="40" r="180" fill="#e11d48" fill-opacity="0.06" />
+    <circle cx="60" cy="360" r="160" fill="#e11d48" fill-opacity="0.05" />
+
+    
+    <rect class="scanline" x="2" y="0" width="816" height="28" fill="#e11d48" fill-opacity="0.035" />
+
+    
+    <rect x="2" y="2" width="816" height="50" fill="#0d0d10" fill-opacity="0.85" />
+    <line x1="2" y1="52" x2="818" y2="52" stroke="#27272a" stroke-width="1" />
+
+    
+    <circle cx="28" cy="27" r="5" fill="#e11d48" />
+    <circle cx="46" cy="27" r="5" fill="#52525b" />
+    <circle cx="64" cy="27" r="5" fill="#27272a" />
+
+    
+    <text x="86" y="31" fill="#e4e4e7" font-size="13" font-weight="600" class="mono">
+      ewandro@predator-ph315-54 <tspan fill="#71717a">~</tspan> <tspan fill="#e11d48">./neofetch --rig</tspan>
+    </text>
+
+    
+    <circle cx="728" cy="27" r="4" fill="#22c55e" class="pulse" filter="url(#glow)" />
+    <text x="740" y="31" fill="#a1a1aa" font-size="11" font-weight="600" letter-spacing="1.2" class="mono">ONLINE</text>
+
+    
+    <g class="fade-in d1">
+      <text x="32" y="88" fill="#ff2a55" font-size="11" font-weight="700" letter-spacing="2" class="mono">WORKSTATION // HARDWARE PROFILE</text>
+      <text x="32" y="114" fill="#f4f4f5" font-size="22" font-weight="700" class="sans">Acer Predator PH315-54</text>
+      <text x="32" y="134" fill="#a1a1aa" font-size="12" class="mono">Microsoft Windows 11 Pro · Build 26300 (64-bit) · BIOS V1.17</text>
+    </g>
+
+    
+    <line x1="32" y1="150" x2="788" y2="150" stroke="#27272a" stroke-width="1" />
+
+    
+    
+    <g class="fade-in d2">
+      <rect x="32" y="168" width="368" height="58" rx="8" fill="#131317" stroke="#27272a" stroke-width="1" />
+      <text x="48" y="188" fill="#e11d48" font-size="10" font-weight="700" letter-spacing="1.5" class="mono">CPU</text>
+      <text x="48" y="208" fill="#f4f4f5" font-size="13" font-weight="600" class="mono">Intel Core i7-11800H</text>
+      <text x="384" y="208" fill="#71717a" font-size="11" text-anchor="end" class="mono">8C / 16T · 2.30 GHz</text>
+    </g>
+
+    
+    <g class="fade-in d3">
+      <rect x="420" y="168" width="368" height="58" rx="8" fill="#131317" stroke="#27272a" stroke-width="1" />
+      <text x="436" y="188" fill="#e11d48" font-size="10" font-weight="700" letter-spacing="1.5" class="mono">GPU</text>
+      <text x="436" y="208" fill="#f4f4f5" font-size="13" font-weight="600" class="mono">GeForce RTX 3070 Laptop</text>
+      <text x="772" y="208" fill="#71717a" font-size="11" text-anchor="end" class="mono">+ Intel UHD</text>
+    </g>
+
+    
+    <g class="fade-in d4">
+      <rect x="32" y="238" width="368" height="58" rx="8" fill="#131317" stroke="#27272a" stroke-width="1" />
+      <text x="48" y="258" fill="#e11d48" font-size="10" font-weight="700" letter-spacing="1.5" class="mono">MEMORY</text>
+      <text x="48" y="278" fill="#f4f4f5" font-size="13" font-weight="600" class="mono">64 GB DDR4-3200 (2×32 GB)</text>
+      <text x="384" y="278" fill="#71717a" font-size="11" text-anchor="end" class="mono">G.Skill F4-3200C22</text>
+    </g>
+
+    
+    <g class="fade-in d5">
+      <rect x="420" y="238" width="368" height="58" rx="8" fill="#131317" stroke="#27272a" stroke-width="1" />
+      <text x="436" y="258" fill="#e11d48" font-size="10" font-weight="700" letter-spacing="1.5" class="mono">STORAGE</text>
+      <text x="436" y="278" fill="#f4f4f5" font-size="13" font-weight="600" class="mono">476.9 GB NVMe SSD</text>
+      <text x="772" y="278" fill="#22c55e" font-size="11" text-anchor="end" class="mono">HEALTHY</text>
+    </g>
+
+    
+    <g class="fade-in d6">
+      <rect x="32" y="308" width="368" height="44" rx="8" fill="#131317" stroke="#27272a" stroke-width="1" />
+      <text x="48" y="335" fill="#71717a" font-size="11" font-weight="700" class="mono">DISPLAY</text>
+      <text x="114" y="335" fill="#e4e4e7" font-size="12" class="mono">1920 × 1080 @ <tspan fill="#ff2a55" font-weight="700">144 Hz</tspan></text>
+
+      <rect x="420" y="308" width="368" height="44" rx="8" fill="#131317" stroke="#27272a" stroke-width="1" />
+      <text x="436" y="335" fill="#71717a" font-size="11" font-weight="700" class="mono">WI-FI</text>
+      <text x="486" y="335" fill="#e4e4e7" font-size="12" class="mono">Killer AX1650i · <tspan fill="#ff2a55" font-weight="700">1.6 Gbps</tspan></text>
+    </g>
+
+    
+    <g class="fade-in d7">
+      <rect x="32" y="366" width="520" height="4" rx="2" fill="#27272a" />
+      <rect class="bar-fill" x="32" y="366" width="460" height="4" rx="2" fill="url(#barGrad)" />
+      <text x="568" y="372" fill="#71717a" font-size="10" class="mono">DRIVER 32.0.16.2147 · SAMSUNG MZVL2512HCJQ</text>
+      <rect x="784" y="362" width="7" height="12" fill="#e11d48" class="blink" />
+    </g>
+  </g>
+</svg>
