@@ -1,0 +1,82 @@
+﻿=== SISTEMA ===
+
+
+Manufacturer : Acer
+Model        : Predator PH315-54
+RAM_Total_GB : 63,78
+
+
+
+
+
+
+Caption        : Microsoft Windows 11 Pro
+Version        : 10.0.26300
+BuildNumber    : 26300
+OSArchitecture : 64 bits
+
+
+
+
+
+
+SMBIOSBIOSVersion : V1.17
+ReleaseDate       : 14/07/2026 21:00:00
+
+
+
+
+=== CPU ===
+
+
+Name                      : 11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz
+NumberOfCores             : 8
+NumberOfLogicalProcessors : 16
+MaxClockSpeed             : 2304
+
+
+
+
+=== GPU E TELA ===
+
+Name                               DriverVersion CurrentHorizontalResolution CurrentVerticalResolution CurrentRefreshRa
+                                                                                                                     te
+----                               ------------- --------------------------- ------------------------- ----------------
+Intel(R) UHD Graphics              30.0.101.1273                        1920                      1080              144
+NVIDIA GeForce RTX 3070 Laptop GPU 32.0.16.2147                                                                        
+
+
+
+=== MEMORIA RAM (MODULOS) ===
+
+DeviceLocator              Manufacturer PartNumber           GB Speed ConfiguredClockSpeed
+-------------              ------------ ----------           -- ----- --------------------
+Controller0-ChannelA-DIMM0 G Skill Intl F4-3200C22-32GRS     32  3200                 3200
+Controller1-ChannelA-DIMM0 G Skill Intl F4-3200C22-32GRS     32  3200                 3200
+
+
+
+=== ARMAZENAMENTO ===
+
+FriendlyName               MediaType BusType    GB HealthStatus
+------------               --------- -------    -- ------------
+SAMSUNG MZVL2512HCJQ-00BT7 SSD       NVMe    476,9 Healthy     
+
+
+
+=== REDE ATIVA ===
+
+Name  InterfaceDescription                                               LinkSpeed
+----  --------------------                                               ---------
+Wi-Fi Killer(R) Wi-Fi 6 AX1650i 160MHz Wireless Network Adapter (201NGW) 1.6 Gbps 
+
+
+
+=== BATERIA ===
+
+Name    EstimatedChargeRemaining BatteryStatus
+----    ------------------------ -------------
+AP18E7M                       75             2
+
+
+
